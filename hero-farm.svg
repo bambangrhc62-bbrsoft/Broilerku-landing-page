@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500" fill="none">
+<defs>
+ <linearGradient id="bg" x1="75" y1="45" x2="530" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#E5F0D9"/><stop offset="1" stop-color="#F5F8EF"/></linearGradient>
+ <linearGradient id="house" x1="160" y1="130" x2="430" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#DCE9D4"/></linearGradient>
+ <filter id="shadow" x="70" y="70" width="500" height="400" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<ellipse cx="318" cy="408" rx="225" ry="38" fill="#7FA56D" opacity=".18" filter="url(#shadow)"/>
+<circle cx="330" cy="235" r="205" fill="url(#bg)"/>
+<circle cx="465" cy="108" r="37" fill="#D5E9BD"/>
+<path d="M99 339 305 151l211 188v58H99v-58Z" fill="url(#house)" stroke="#B8CEAE" stroke-width="3"/>
+<path d="m80 340 225-205 232 205-18 18-214-188-208 188-17-18Z" fill="#315D3C"/>
+<path d="M151 326h306v72H151z" fill="#E8F0E2"/>
+<path d="M181 350h78v48h-78zM283 350h78v48h-78zM385 350h45v48h-45z" fill="#C8DDBE"/>
+<path d="M190 350v48m78-48v48m15-48v48m78-48v48" stroke="#9CB98E" stroke-width="3"/>
+<path d="M105 401h414" stroke="#7A9D68" stroke-width="5" stroke-linecap="round"/>
+<path d="M125 419c40-14 80-14 120 0m38 0c40-14 80-14 120 0m38 0c25-10 50-10 75 0" stroke="#9EBC8C" stroke-width="4" stroke-linecap="round"/>
+<!-- chickens -->
+<g transform="translate(180 292)"><ellipse cx="0" cy="20" rx="24" ry="17" fill="#fff"/><circle cx="16" cy="4" r="11" fill="#fff"/><path d="M11-7c-2-9 4-11 7-4 5-7 10-3 6 4" fill="#E98B54"/><circle cx="20" cy="2" r="1.7" fill="#294832"/><path d="m27 5 12 4-12 4" fill="#E9A14C"/><path d="m-6 34-2 12m14-12 1 12" stroke="#C98D4A" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(245 304) scale(.82)"><ellipse cx="0" cy="20" rx="24" ry="17" fill="#fff"/><circle cx="16" cy="4" r="11" fill="#fff"/><path d="M11-7c-2-9 4-11 7-4 5-7 10-3 6 4" fill="#E98B54"/><circle cx="20" cy="2" r="1.7" fill="#294832"/><path d="m27 5 12 4-12 4" fill="#E9A14C"/><path d="m-6 34-2 12m14-12 1 12" stroke="#C98D4A" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(395 300) scale(.9)"><ellipse cx="0" cy="20" rx="24" ry="17" fill="#fff"/><circle cx="16" cy="4" r="11" fill="#fff"/><path d="M11-7c-2-9 4-11 7-4 5-7 10-3 6 4" fill="#E98B54"/><circle cx="20" cy="2" r="1.7" fill="#294832"/><path d="m27 5 12 4-12 4" fill="#E9A14C"/><path d="m-6 34-2 12m14-12 1 12" stroke="#C98D4A" stroke-width="3" stroke-linecap="round"/></g>
+<!-- leaves -->
+<path d="M87 260c-19-28-10-52 18-58 9 28 1 47-18 58Zm0 0c-3-29 13-46 40-42-1 26-15 41-40 42Z" fill="#75A85F"/>
+<path d="M501 270c-15-25-7-45 17-49 8 24 1 41-17 49Zm0 0c-2-26 12-41 36-37-1 23-13 36-36 37Z" fill="#75A85F"/>
+<!-- floating mini card -->
+<rect x="350" y="72" width="148" height="70" rx="13" fill="#fff" stroke="#E4EBDD"/>
+<circle cx="375" cy="107" r="13" fill="#E8F3DF"/><path d="m369 107 4 4 8-9" stroke="#4F9850" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M398 98h75M398 111h54" stroke="#A8B7A8" stroke-width="5" stroke-linecap="round"/>
+<rect x="94" y="170" width="118" height="58" rx="12" fill="#fff" stroke="#E4EBDD"/>
+<circle cx="117" cy="199" r="12" fill="#FFF0DF"/><path d="M112 200h10m-5-5v10" stroke="#D98D42" stroke-width="2" stroke-linecap="round"/>
+<path d="M139 191h58M139 204h43" stroke="#A8B7A8" stroke-width="5" stroke-linecap="round"/>
+</svg>
